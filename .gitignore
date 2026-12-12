@@ -1,0 +1,39 @@
+# ---- R / RStudio session files ----
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+
+# ---- Deployment / package caches ----
+rsconnect/
+renv/library/
+renv/staging/
+packrat/lib*/
+
+# ---- macOS ----
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+
+# ---- Dropbox ----
+*conflicted copy*
+*Conflicted Copy*
+*Case Conflict*
+.dropbox
+.dropbox.attr
+.dropbox.cache/
+
+# ---- Editors and temporary files ----
+.vscode/
+.idea/
+*.swp
+*~
+.~lock.*
+
+# ---- Secrets (never commit tokens) ----
+.Renviron
+.env
+*.pem
